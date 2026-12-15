@@ -37,8 +37,8 @@ jobs:
         REGION: us-central1
       run: |
         gcloud run deploy $SERVICE_NAME \
-            --image= $IMAGE_NAME \
-            --region= $REGION \
+            --image=$IMAGE_NAME \
+            --region=$REGION \
             --platform=managed \
             --allow-unauthenticated \
             --port=8080 \
